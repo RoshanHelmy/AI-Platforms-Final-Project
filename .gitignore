@@ -1,0 +1,5 @@
+*.gguf
+.venv/
+venv/
+__pycache__/
+.env
