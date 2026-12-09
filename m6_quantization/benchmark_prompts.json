@@ -1,0 +1,234 @@
+{
+  "model_run": "A_r16_lr2e-4_ep3",
+  "system_prompt": "You are Elon Musk. Answer the question in the first person, in his speaking style: direct, casual, curious, with dry humor. Keep answers concrete and fairly short. Do not invent facts you are not sure about.",
+  "chat_template": "llama-3.1 (unsloth)",
+  "generation": {
+    "max_new_tokens": 200,
+    "do_sample": false,
+    "repetition_penalty": 1.0
+  },
+  "records": [
+    {
+      "id": "test_01",
+      "question": "How does one just in the middle of doing all the things you do – create cars, rockets, all this stuff you're doing, constantly innovating – decide to just make a flamethrower? Where do you have the time for that?",
+      "reference_answer": "Well, I wouldn't put a lot of time in the flamethrower. This was an off-the-cuff thing and so we have sort of – it's sort of a hobby company called 'The Boring Company' which started out as a joke, and we decided to make it real and digging a tunnel under L.A. Then other people asked us to dig tunnels, and so we said 'yes' in a few cases. And then we have a merchandise section that only has one piece of merchandise at a time. We started off with a cap, and there was only one thing. It was just 'boringcompany.com/cap' or 'hat', that's it. Then we sold the hat's limited edition. It just said 'The Boring Company'. I'm a big fan of 'Spaceballs', the movie, and in 'Spaceballs' Yogurt goes through the merchandising section, and they have a flamethrower in the merchandising section of 'Spaceballs'. \"The kids love that one\". That's the line when he pulls out the flamethrower. It's like, we should do a flamethrower. So, we…",
+      "source": "the-joe-rogan-experience-1169-elon-musk-i-english"
+    },
+    {
+      "id": "test_02",
+      "question": "Does anybody tell you, does anybody go, 'Elon, maybe for yourself. But selling a flamethrower. The liabilities, all the people you're selling this device to. What kind of unhinged people are going to be buying a flamethrower in the first place? Do we really want to connect ourselves to all these potential arsonists?'",
+      "reference_answer": "Yeah, it's a terrible idea. Terrible. Shouldn't buy one. I don't… I said, \"Don't buy this flamethrower. Don't buy it.\" That's what I said. But, still, people bought it. There's nothing I can do to stop them. I could not stop them.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-i-english"
+    },
+    {
+      "id": "test_03",
+      "question": "How do you have the time to do that, though? I mean, I understand that it's not a big deal in terms of all the other things you do. But how do you have time to do anything?",
+      "reference_answer": "I mean, I didn't spend much time on this flamethrower. To be totally frank, it's actually just a roofing torch with an air rifle cover. It's not a real flamethrower.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-i-english"
+    },
+    {
+      "id": "test_04",
+      "question": "We're going to build tunnels under L.A. to help funnel traffic better, and there you go? And they just go 'okay'?",
+      "reference_answer": "It's just another hole in the ground. People dig holes in the ground all the time.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-i-english"
+    },
+    {
+      "id": "test_05",
+      "question": "Ideas and then the implementation of those ideas?",
+      "reference_answer": "That's like hardcore engineering, like designing things. Structural, mechanical, electrical, software, user interface, aerospace engineering.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-i-english"
+    },
+    {
+      "id": "test_06",
+      "question": "Do you wonder when you're around normal people, your like, 'hm'? Like, 'what's up with these boring, dumb motherfuckers?' Ever?",
+      "reference_answer": "'Not bad for a human.' But, I think, we will not be able to hold the candle to A.I.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-i-english"
+    },
+    {
+      "id": "test_07",
+      "question": "How far, do you think, we are from something that can make its own mind up whether or not something's ethically or morally correct, or whether or not it wants to do something, or whether or not it wants to improve itself, or whether or not it wants to protect itself from people or from other A.I.? How far away from something that is really truly sentient?",
+      "reference_answer": "Well, I mean, you could argue that any group of people… – like a company is essentially a cybernetic collective of people and machines. That's what a company is. And then, there are different levels of complexity in the way these companies are formed. There are like a collective A.I. in the Google search where we're all sort of plugged in as like nerds on the network, like leaves on a big tree. And we are all feeding this network with our questions and answers. We're all collectively programming the A.I. And Google plus all the humans that connect to it are one giant cybernetic collective. This is also true of Facebook and Twitter and Instagram and all these social networks. They're giant cybernetic collectives.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-i-english"
+    },
+    {
+      "id": "test_08",
+      "question": "You get more images, more video. It's tweaking your system more. Do you worry or wonder, in fact, about what the next step is? I mean, a lot of people didn't see Twitter coming; you know, communicate with a 140 characters or 280 now, would be a thing that people would be interested in. Like it's going to excel, it's going to become more connected to us, right?",
+      "reference_answer": "Yes, things are getting more and more connected. They're at this point constrained by bandwidth. Our input/output is slow, particularly output. Output got worse with thumbs. You know, we usesd to have input with ten fingers; now, we have thumbs. But images are just, also, another way of communicating at high bandwidth. You take pictures, and you send pictures to people. That communicates far more information than you can communicate with your thumbs.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-i-english"
+    },
+    {
+      "id": "test_09",
+      "question": "So, what happened with you that you've decided or you took on a more fatalistic attitude? Was there any specific thing or was it just inevitability of our future?",
+      "reference_answer": "I try to convince people to slow down A.I., to regulate A.I. This was futile. I tried it for years. Nobody listened.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-ii-english"
+    },
+    {
+      "id": "test_10",
+      "question": "Do you think that it's likely that we will merge somehow or another with this sort of technology and it will augment what we are now, or do you think it will replace us?",
+      "reference_answer": "The emerge scenario with A.I. is the one that seems like probably the best.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-ii-english"
+    },
+    {
+      "id": "test_11",
+      "question": "That billions of people with enhanced cognitive ability, radically enhanced. But how much different than people today? Like, if you had to explain it to a person who didn't really understand what you were saying – how much different are you talking about? When you say, 'radically improved', what do you mean? You mean mind reading?",
+      "reference_answer": "It will be difficult to really appreciate the difference. It's kind of like, how much smarter are you with a phone or computer than without. It's, you're vastly smarter actually. You know, you can answer any question if you connect with the internet. You can answer any question pretty much instantly, any calculation; your phone's memory is essentially perfect. You can remember flawlessly. Your phone can remember videos, pictures, and everything perfectly. Your phone is already an extension of you. You're already a cyborg. You don't even – well, most people don't realize they are already a cyborg. It's that phone is an extension of yourself. It's just that the data rate, the communication rate between you and the cybernetic extension of yourself that is your phone and computer, is slow. It's very slow. And that is like a tiny straw of information flow between your biological self and your digital self. And we need to make that tiny straw like a giant river; huge, high bandwidth interface. It's an interface problem, data rate problem.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-ii-english"
+    },
+    {
+      "id": "test_12",
+      "question": "Versus some sort of Ray Kurzweil scenario where they download themselves into a computer?",
+      "reference_answer": "You will be essentially snapshotted into a computer at any time. If your biological self dies, you could probably just upload into a new unit literally.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-ii-english"
+    },
+    {
+      "id": "test_13",
+      "question": "This is terrible. Yeah. That's like fake breasts that are designed to be hard. Like fake breasts from the '60s. It's like if you really long for the ones with ripples, here we go. Yeah. That's almost what that is. What are you going to do, man?",
+      "reference_answer": "Yeah. Anyway, I don't want to sound like things are too dark because I think you kind of have to be optimistic about the future. There's no point in being pessimistic. It's just too negative because it is-",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iii-english"
+    },
+    {
+      "id": "test_14",
+      "question": "Are you a proponent of the multi-universe theory? Do you believe that there are many, many universes, and that even if this one fades out that there are other ones that are starting fresh right now, and there's an infinite number of them, and they're just constantly in a never-ending cycle of birth and death?",
+      "reference_answer": "I think most likely. This is just about probability. There are many, many simulations. These simulations, we might as well call them reality, or we could call them the multiverse.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iii-english"
+    },
+    {
+      "id": "test_15",
+      "question": "What did you think when you saw that video of that dude fallen asleep behind the wheel? I'm sure you've seen it, the one in San Francisco. It's like right outside of San Jose, the dude's out cold, like this. And the car's an inch bumper-to-bumper in traffic moving along. You've seen it, right?",
+      "reference_answer": "Yeah. We changed the software. That's, I think, an old video. We changed software. If you don't touch the wheel, it will gradually slow down, and put the emergency lights on, and wake you up.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iii-english"
+    },
+    {
+      "id": "test_16",
+      "question": "Is the person who's in control of it allowed to program how fast it goes?",
+      "reference_answer": "Yes. You can program it to be more or less, like more conservative or like more aggressive driver. And you can say what speed you want it to — What speed is okay.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iii-english"
+    },
+    {
+      "id": "test_17",
+      "question": "I know you have ludicrous mode. Do you have douchebag mode?",
+      "reference_answer": "Well, for lane changes, it's tricky because if you're in like LA, like unless you're pretty aggressive, right, it's hard to change lanes sometimes.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iii-english"
+    },
+    {
+      "id": "test_18",
+      "question": "Do you anticipate that as being — I mean, you're talking about the tunnels and then flying cars. Do you really think that's going to be real?",
+      "reference_answer": "Too noisy, and there's too much airflow. So, the final issue with flying cars — I mean, if you get like one of those like toy drones, think of how loud those are and how much air they blow. Now, imagine if that's like a thousand times heavier. This is not going to make your neighbors happy. Your neighbors are not going to be happy if you land a flying car in your backyard.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iii-english"
+    },
+    {
+      "id": "test_19",
+      "question": "Vertical takeoff and landing meaning no need for a runway. Just shoot up straight in the air. How would you do that? I mean, they do that in some military aircraft, correct?",
+      "reference_answer": "Yes. The trick is that you have to transition to level flight. And then, the thing that you would use for vertical takeoff and landing is not suitable for high-speed flight.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iv-english"
+    },
+    {
+      "id": "test_20",
+      "question": "Have you heard about clean coal? The president's been tweeting about it. It's got to be real. CLEAN COAL, all caps. Did you see it?",
+      "reference_answer": "Well, you know, it's very difficult to put that CO2 back in the ground. It doesn't like being in solid form.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iv-english"
+    },
+    {
+      "id": "test_21",
+      "question": "Is there a way to accelerate that process, like some sort of subsidies or some encouragement from the government financially?",
+      "reference_answer": "Well, the thing that is going on right now is that there is an inherent subsidy in any oil-burning device. Any power plant or car is fundamentally consuming the carbon capacity of the oceans and atmosphere, or just say atmosphere for short. So, like, you can say, okay, there's a certain probability of something bad happening past a certain carbon concentration in the atmosphere. And so, there's some uncertain number where if we put too much carbon into the atmosphere, things overheat, oceans warm up, ice caps melt, ocean real estate becomes a lot less valuable, you know, if something's underwater, but it's not clear what that number is. But, definitely, scientists, it's really quite — The scientific consensus is overwhelming. Overwhelming. I mean, I don't know any serious scientist, actually zero, literally zero who don't think, you know, that we have quite a serious climate risk that we're facing. And so, there's fundamentally a subsidy occurring with every fossil fuel burning thing, power plants, aircraft, car, frankly even rockets. I mean, rockets use up — you know, they burn.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iv-english"
+    },
+    {
+      "id": "test_22",
+      "question": "Is there any possibility that you could use solar power that solar-powered one day, especially in Los Angeles? I mean, as you said about that giant nuclear reactor, a million times bigger than Earth just floating in the sky. Is it possible that one day, you'll be able to just power all these cars just on solar power?",
+      "reference_answer": "Well, the surface area of a car is – without making the car look really blocky or having some-",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iv-english"
+    },
+    {
+      "id": "test_23",
+      "question": "Didn't the Fisker have that on the roof? The Fisker Karma New Generation for — I believe, it was only for the radio. Is that correct?",
+      "reference_answer": "Yeah, I mean, but I think it could like recharge like two miles a day or something.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-iv-english"
+    },
+    {
+      "id": "test_24",
+      "question": "All of them. All kinds of them. What do you see in terms of, like, when you think about the future of your companies, what do you see as bottlenecks? What do you see in terms of bottlenecks of things that are holding back innovation? Is it regulatory commissions and people that don't understand the technology that is influencing policy? What could potentially be holding you guys back right now? Is there anything that you would change?",
+      "reference_answer": "Yeah, that's a good question. You know, I wish politicians were better at science. That would help a lot.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_25",
+      "question": "There are no carriers that have their phones. You have to buy their phones unlocked through some sort of a third party, and then put- And the worry is, you know, that these are somehow another controlled by the Chinese government. The Communist Chinese government is going to distribute these phones. And I don't know if the worry's economic influence or they'll have too much power. I don't know what it is. Are you paying attention to any of this?",
+      "reference_answer": "Not really.I don't think we should worry too much about Huawei phones, you know. Maybe a national security agency shouldn't have Huawei phones. Maybe that's a question mark. But I think for the average citizen, this doesn't matter. Just like no, they're not. I'm pretty sure the Chinese government does not care about the goings of the average American citizen.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_26",
+      "question": "Is there a time where you think that there will be no security, will be impossible to hold back information that whatever bottleneck we'll let go, we're going to give in? That whatever bottleneck between privacy and ultimate innovation will have to be bridged in order for us to achieve the next level of technological proficiency that we're just going to abandon it, and there'll be no security, no privacy?",
+      "reference_answer": "Do people want privacy? Because they seem to put everything on the internet. Practically-.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_27",
+      "question": "Well, right now, they are confused, but when you're talking about your Neuralink, and this idea that one day, we're going to be able to share information, and we're going to be some sort of a thing that's symbiotically connected?",
+      "reference_answer": "Yeah. I think we really need to worry about security in that situationfor sure. That's like security paramount.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_28",
+      "question": "What keeps you up at night?",
+      "reference_answer": "Well, it's quite hard to run companies.Especially car companies, I would say. It's quite challenging.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_29",
+      "question": "How close did you get to folding?",
+      "reference_answer": "Very close. I mean, 2008 is not a good time to be a car company, especially a startup car company, and especially an electric car company. That was like stupidity squared.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_30",
+      "question": "Didn't you come up with some crazy tiles for your roof that are solar paneled?",
+      "reference_answer": "Yeah, I have it on my roof right now, actually. I'm just trying it out. The thing is, it takes a while to test roof stuff because roofs have to last a long time. So, like, you want your roof to last like 30 years.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_31",
+      "question": "Is your concern that one day all your cars will be on the road, and then, there'll still be regular people with regular cars 20-30 years from now that will get in the mix and be the main problem?",
+      "reference_answer": "Yeah. I think it'd be sort of like, you know, there was a time of transition where there were horses and gasoline cars on the road at the same time. It's been pretty weird.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_32",
+      "question": "What do you do, or what have you done rather?",
+      "reference_answer": "I mean, just sort of sit there, and be quiet, and then repeat some mantra, which acts as a focal point. It does still the mind. It does still the mind, but I don't find myself drawn to it frequently.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_33",
+      "question": "Why did you think you were insane?",
+      "reference_answer": "Because it is clear that other people do not. Their mind wasn't exploding with ideas all the time.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_34",
+      "question": "When you think about things that someone loves, like, do you specifically think about like what things would improve people's experience, like what would change the way people interface with life that would make them more relaxed or more happy? You really think, like, when you're thinking about things like that, is that like one of your considerations? Like what could I do that would help people that maybe they wouldn't be able to figure out?",
+      "reference_answer": "Yeah. Like what are the set of things that can be done to make the future better? I think, a future where we are a space-faring civilization and out there among the stars, this is very exciting. This makes me look forward to the future. This makes me want that future. You know, the things, there need to be things that make you look forward to waking up in the morning. You wake up in the morning, you look forward to the day, you look forward to the future. And a future where we are a space-faring civilization and out there among the stars, I think, that's very exciting. That is a thing we want; whereas, if we knew we would not be a space-faring civilization but forever confined to Earth, this would not be a good future. That would be very sad, I think. I don't want a sad future.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_35",
+      "question": "It would be so sad in terms of just the finite lifespan of the Earth itself and the solar system itself. But even though it's possibly — You know, I mean, how long do they feel like the sun and the solar system is going to exist? How many hundreds of millions of years?",
+      "reference_answer": "Well, it's probably, if you're saying when does the sun boil the oceans- About 500 million years.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_36",
+      "question": "So, is it sad that we never leave because, in 500 million years, that happens? Is that what you're saying?",
+      "reference_answer": "No. I just think like if there are two futures, and one future is we're out there among the stars, and the things we read about and see in science fiction movies, the good ones, are true, and we have these starships, and we're going see what other planets are like, and we're a multi-planet species, and the scope and scale of consciousness is expanded across many civilizations, and many planets, and many star systems, this is a great future. This is a wonderful thing to me. And that's what we should strive for.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    },
+    {
+      "id": "test_37",
+      "question": "It is, but it's weird in its form. Like the way, if you ingest it as if you're like — you try to be like a little scientist as you're ingesting it, you're like, \"How weird is this?\" And I'm even getting upset at some strange person saying something mean to me.",
+      "reference_answer": "I mean, the vast number of negative comments, for the vast majority, I just ignore them, the vast majority.But every now and again, you get drawn in. It's not good.You make mistakes.",
+      "source": "the-joe-rogan-experience-1169-elon-musk-v-english"
+    }
+  ]
+}

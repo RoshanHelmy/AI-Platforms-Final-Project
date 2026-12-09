@@ -1,0 +1,7 @@
+Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
+
+The model is also subject to the Llama 3.2 Acceptable Use Policy:
+https://dev.meta.ai/llama/llama3_2/use-policy
+
+This notice is provided for attribution. Consult the full license for the terms governing use and redistribution:
+https://dev.meta.ai/llama/llama3_2/license
