@@ -1,6 +1,7 @@
 """FastAPI service for the project's CPU-hosted GGUF model."""
 
 from contextlib import asynccontextmanager
+from threading import Lock
 from time import perf_counter
 from typing import Annotated
 
@@ -37,6 +38,7 @@ async def lifespan(app: FastAPI):
         n_threads_batch=-1,
         verbose=False,
     )
+    app.state.model_lock = Lock()
     yield
     del app.state.model
 
@@ -79,15 +81,16 @@ def chat(payload: ChatRequest, request: Request) -> dict[str, str | int]:
     if payload.seed is not None:
         sampling["seed"] = payload.seed
 
-    result = model.create_chat_completion(
-        messages=[
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": payload.question},
-        ],
-        max_tokens=payload.max_new_tokens,
-        temperature=payload.temperature,
-        **sampling,
-    )
+    with request.app.state.model_lock:
+        result = model.create_chat_completion(
+            messages=[
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": payload.question},
+            ],
+            max_tokens=payload.max_new_tokens,
+            temperature=payload.temperature,
+            **sampling,
+        )
     latency_ms = round((perf_counter() - started) * 1000)
     answer = result["choices"][0]["message"].get("content") or ""
     return {"answer": answer, "latency_ms": latency_ms}

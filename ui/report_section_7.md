@@ -1,0 +1,7 @@
+# 7. User interface
+
+The project interface is a responsive, static web page built with HTML, CSS, and vanilla JavaScript. We chose this small stack so it can be served directly in the Codespace without a frontend build step or additional runtime dependencies. Run it from the repository root with `python -m http.server 4173 --directory ui` and run the FastAPI service separately on port 8000.
+
+The page lets a user enter one question, adjust `max_new_tokens` (1–512) and `temperature` (0–1.5), and send those values to `POST /chat`. The API base URL is kept in one setting, can be edited in the page, and is saved in browser storage. If the UI is opened from a public Codespaces port, it derives the corresponding public port 8000 address. While the request is in progress, the submit button and connection indicator show the loading state. On success, the UI displays the answer and `latency_ms`. It gives distinct, plain-language messages for an unreachable API, a 422 validation response, and server errors.
+
+The interface displays an “AI imitation, not Elon Musk” notice and labels the response as generated, not a quotation. The included screenshot is a labeled UI preview using a sample response; it demonstrates the complete question-and-answer layout but is not a live model result. A final report screenshot and measured latency should be captured after the public Codespaces port 8000 is running and the page has received a real model response.

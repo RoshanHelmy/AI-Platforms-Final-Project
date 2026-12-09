@@ -1,0 +1,164 @@
+<!doctype html>
+<!--
+  Run from the repository root with:
+    python -m http.server 4173 --directory ui
+  Start the FastAPI service on port 8000. In Codespaces, both ports must be public.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#11151d" />
+    <meta
+      name="description"
+      content="An educational AI imitation interface for exploring questions about technology and the future."
+    />
+    <title>Talk Like Elon — AI style demo</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Talk Like Elon home">
+          <span class="brand-mark" aria-hidden="true">T<span>L</span></span>
+          <span class="brand-copy">TALK <span>LIKE ELON</span></span>
+        </a>
+        <a class="project-link" href="https://github.com/RoshanHelmy/AI-Platforms-Final-Project" target="_blank" rel="noreferrer">
+          AI Platforms project <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> EXPERIMENTAL LANGUAGE MODEL</div>
+            <h1 id="page-title">Big questions.<br /><span>First-principles</span> answers.</h1>
+            <p class="hero-description">
+              Explore ideas about technology, energy, and the future with an educational AI style imitation.
+            </p>
+            <div class="notice" role="note">
+              <span class="notice-icon" aria-hidden="true">i</span>
+              <span><strong>AI imitation, not Elon Musk.</strong> Answers are generated and may be inaccurate or invented.</span>
+            </div>
+          </div>
+          <div class="orbit-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <span class="planet"></span>
+            <span class="orbit-star star-one">✦</span>
+            <span class="orbit-star star-two">✧</span>
+            <span class="orbit-star star-three">·</span>
+            <span class="orbit-label">QUESTION<br />THE LIMITS</span>
+          </div>
+        </section>
+
+        <section class="workspace" aria-label="Ask a question">
+          <div class="panel question-panel">
+            <div class="panel-heading">
+              <div>
+                <div class="section-kicker">01 / YOUR PROMPT</div>
+                <h2>What are you curious about?</h2>
+              </div>
+              <span class="status-pill"><span class="status-indicator"></span><span id="connection-label">READY</span></span>
+            </div>
+
+            <form id="chat-form" novalidate>
+              <label class="visually-hidden" for="question">Your question</label>
+              <div class="textarea-wrap">
+                <textarea
+                  id="question"
+                  name="question"
+                  maxlength="2000"
+                  rows="4"
+                  placeholder="e.g. What is the biggest bottleneck to getting humans to Mars?"
+                  required
+                ></textarea>
+                <div class="textarea-footer">
+                  <span class="prompt-hint"><span aria-hidden="true">↳</span> Ask one question at a time</span>
+                  <span id="char-count" class="char-count">0 / 2000</span>
+                </div>
+              </div>
+
+              <div class="controls-row">
+                <label class="control" for="max-new-tokens">
+                  <span class="control-label">MAX RESPONSE</span>
+                  <span class="range-row">
+                    <input id="max-new-tokens" name="max_new_tokens" type="range" min="1" max="512" value="256" step="1" />
+                    <output id="token-value" for="max-new-tokens">256</output>
+                  </span>
+                  <span class="control-caption">tokens</span>
+                </label>
+                <label class="control" for="temperature">
+                  <span class="control-label">CREATIVITY</span>
+                  <span class="range-row">
+                    <input id="temperature" name="temperature" type="range" min="0" max="1.5" value="0.7" step="0.1" />
+                    <output id="temperature-value" for="temperature">0.7</output>
+                  </span>
+                  <span class="control-caption">temperature</span>
+                </label>
+              </div>
+
+              <details class="api-settings">
+                <summary><span class="settings-icon" aria-hidden="true">⚙</span> API connection <span id="api-summary" class="api-summary"></span></summary>
+                <div class="api-setting-body">
+                  <label for="api-url">API base URL</label>
+                  <div class="api-input-row">
+                    <input id="api-url" type="url" inputmode="url" autocomplete="url" spellcheck="false" />
+                    <button id="save-api-url" class="save-button" type="button">Save</button>
+                  </div>
+                  <p>Codespaces: make port 8000 public. The matching URL is detected when this page runs on another public Codespaces port.</p>
+                </div>
+              </details>
+
+              <button id="submit-button" class="submit-button" type="submit">
+                <span class="button-copy">Generate answer</span>
+                <span class="button-arrow" aria-hidden="true">↗</span>
+              </button>
+            </form>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </div>
+
+          <section id="answer-panel" class="panel answer-panel" aria-labelledby="answer-title" aria-live="polite" hidden>
+            <div class="answer-heading">
+              <div>
+                <div class="section-kicker">02 / MODEL RESPONSE</div>
+                <h2 id="answer-title">A thought to consider</h2>
+              </div>
+              <div class="latency"><span class="latency-dot"></span><span id="latency-value">—</span><span>ms</span></div>
+            </div>
+            <div class="answer-rule"></div>
+            <p id="answer-text" class="answer-text"></p>
+            <div class="answer-footer">
+              <span id="response-badge" class="response-badge"><span aria-hidden="true">✦</span> AI-GENERATED RESPONSE</span>
+              <span id="response-note">Not a quotation or a real statement.</span>
+            </div>
+          </section>
+        </section>
+
+        <section class="ideas" aria-labelledby="ideas-title">
+          <div class="ideas-heading">
+            <div class="section-kicker">NEED A STARTING POINT?</div>
+            <h2 id="ideas-title">Follow a line of thought.</h2>
+          </div>
+          <div class="idea-list">
+            <button class="idea-card" type="button" data-question="What is the biggest bottleneck to getting humans to Mars?">
+              <span class="idea-index">01</span><span class="idea-text">What is the biggest bottleneck to getting humans to Mars?</span><span class="idea-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="idea-card" type="button" data-question="How can we make clean energy more affordable?">
+              <span class="idea-index">02</span><span class="idea-text">How can we make clean energy more affordable?</span><span class="idea-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="idea-card" type="button" data-question="What should people understand about artificial intelligence?"><span class="idea-index">03</span><span class="idea-text">What should people understand about artificial intelligence?</span><span class="idea-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span class="footer-brand">TALK LIKE ELON <span>·</span> AI PLATFORMS 2026</span>
+        <span>Built for learning. Use generated answers thoughtfully.</span>
+      </footer>
+    </div>
+  </body>
+</html>
