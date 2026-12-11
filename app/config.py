@@ -8,3 +8,7 @@ SYSTEM_PROMPT = (
     "style: direct, casual, curious, with dry humor. Keep answers concrete and "
     "fairly short. Do not invent facts you are not sure about."
 )
+
+# M6 evaluation found the quantized model loops ~81% of the time under
+# unpenalized greedy decoding; repeat_penalty=1.15 removes the repetition.
+REPEAT_PENALTY = 1.15

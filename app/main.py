@@ -9,7 +9,13 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, ConfigDict, Field
 
-from app.config import BASE_MODEL, GGUF_FILENAME, HF_REPO_ID, SYSTEM_PROMPT
+from app.config import (
+    BASE_MODEL,
+    GGUF_FILENAME,
+    HF_REPO_ID,
+    REPEAT_PENALTY,
+    SYSTEM_PROMPT,
+)
 
 
 class ChatRequest(BaseModel):
@@ -89,6 +95,7 @@ def chat(payload: ChatRequest, request: Request) -> dict[str, str | int]:
             ],
             max_tokens=payload.max_new_tokens,
             temperature=payload.temperature,
+            repeat_penalty=REPEAT_PENALTY,
             **sampling,
         )
     latency_ms = round((perf_counter() - started) * 1000)
