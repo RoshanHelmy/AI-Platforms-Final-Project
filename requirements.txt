@@ -2,6 +2,5 @@ fastapi>=0.115,<1.0
 uvicorn[standard]>=0.30,<1.0
 pydantic>=2.9,<3.0
 huggingface-hub>=0.26,<2.0
-# Official prebuilt CPU wheels avoid compiling llama.cpp in Codespaces.
 --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
 llama-cpp-python>=0.3.37,<0.4
