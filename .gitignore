@@ -1,8 +1,11 @@
 *.gguf
 .venv/
+.hf_cache/
 venv/
 __pycache__/
 .env
+.env.*
+!.env.example
 data/raw/
 raw.zip
 "*.gguf" 

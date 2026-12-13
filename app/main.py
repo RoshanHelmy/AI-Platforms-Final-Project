@@ -13,6 +13,7 @@ from app.config import (
     BASE_MODEL,
     GGUF_FILENAME,
     HF_REPO_ID,
+    HF_TOKEN,
     REPEAT_PENALTY,
     SYSTEM_PROMPT,
 )
@@ -35,7 +36,24 @@ async def lifespan(app: FastAPI):
     from huggingface_hub import hf_hub_download
     from llama_cpp import Llama
 
-    model_path = hf_hub_download(repo_id=HF_REPO_ID, filename=GGUF_FILENAME)
+    try:
+        model_path = hf_hub_download(
+            repo_id=HF_REPO_ID,
+            filename=GGUF_FILENAME,
+            token=HF_TOKEN or False,
+        )
+    except Exception as error:
+        status_code = getattr(getattr(error, "response", None), "status_code", None)
+        if HF_TOKEN is None and status_code in {401, 403, 404, 429}:
+            raise RuntimeError(
+                "The model could not be accessed on Hugging Face. This repository is "
+                "currently configured as public, so a token should not normally be "
+                "needed. If it is private or gated, or the unauthenticated download "
+                "limit was reached, set HF_TOKEN in your environment or local .env "
+                "file; otherwise verify HF_REPO_ID, GGUF_FILENAME, and the network "
+                "connection."
+            ) from error
+        raise
     app.state.model = Llama(
         model_path=model_path,
         n_ctx=2048,

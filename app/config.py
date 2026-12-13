@@ -1,4 +1,13 @@
-"""Runtime configuration for the public Hugging Face GGUF model."""
+"""Runtime configuration for the Hugging Face-hosted GGUF model."""
+
+import os
+
+from dotenv import load_dotenv
+
+# Environment variables take precedence over values in the local .env file.
+load_dotenv()
+
+HF_TOKEN = os.getenv("HF_TOKEN", "").strip() or None
 
 HF_REPO_ID = "abdelgelilahmed9/talk-like-elon-llama-3.2-3b-q4km"
 GGUF_FILENAME = "Llama-3.2-3B-Instruct.Q4_K_M.gguf"

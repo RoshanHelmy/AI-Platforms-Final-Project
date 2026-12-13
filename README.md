@@ -93,3 +93,13 @@ response = llm.create_chat_completion(
     repeat_penalty=1.0,
 )
 print(response["choices"][0]["message"]["content"])
+
+### Running the API service
+
+Install the service dependencies with `python -m pip install -r requirements.txt`, then start the API from the repository root:
+
+```bash
+uvicorn app.main:app --host 0.0.0.0 --port 8000
+```
+
+The service runs the GGUF model locally with `llama-cpp-python`; it does not call an OpenAI or other model inference API and needs no inference API key. The configured Hugging Face model repository is public, so no credential is normally needed to download it. If the repository is private or gated, copy `.env.example` to `.env` and set a Hugging Face read token in `HF_TOKEN`. The `.env` file is ignored by Git. Never commit a real token.
