@@ -3,7 +3,7 @@
 /*
  * Run from the repository root: python -m http.server 4173 --directory ui
  * Start the FastAPI API on public port 8000. This is a no-build static UI.
- */
+ zoz*/
 
 const API_URL_KEY = "talk-like-elon-api-base-url";
 const DEFAULT_API_BASE_URL = detectDefaultApiBaseUrl();
